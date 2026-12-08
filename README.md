@@ -1,7 +1,7 @@
 ## 
 
 
-![image]([(https://bafkreiexf2tp4ymc7djglypcrzatyrunmj5vrrg3v23ef2fx5g6o4xiw7u.ipfs.inbrowser.link/)])))
+![image](https://bafkreiexf2tp4ymc7djglypcrzatyrunmj5vrrg3v23ef2fx5g6o4xiw7u.ipfs.inbrowser.link/)
 
 ...
 
